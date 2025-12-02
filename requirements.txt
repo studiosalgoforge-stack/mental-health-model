@@ -1,0 +1,8 @@
+streamlit
+google-generativeai
+python-dotenv
+mediapipe
+opencv-python-headless
+numpy
+protobuf<4
+Pillow
